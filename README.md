@@ -1,16 +1,20 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:052e16,70:047857,100:10b981&height=230&section=header&text=VLADYSLAV%20PLUZHNYK&fontSize=39&fontColor=ecfdf5&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%7C%20BACKEND%20FOCUSED&descSize=14&descAlignY=58&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:052e16,70:047857,100:10b981&height=220&section=header&text=VLADYSLAV%20PLUZHNYK&fontSize=40&fontColor=ecfdf5&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%7C%20BACKEND%20FOCUSED&descSize=14&descAlignY=58" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-065f46?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vladyslav-pluzhnyk/)
-[![Gmail](https://img.shields.io/badge/EMAIL-047857?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm%26fs=1%26to=vladyslavpluzhnyk%40gmail.com)
+<a href="https://www.linkedin.com/in/vladyslav-pluzhnyk/">
+  <img src="https://img.shields.io/badge/LINKEDIN-065f46?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vladyslavpluzhnyk%40gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-047857?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<br/>
+<br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=600&lines=Building+scalable+backend+systems;Turning+ideas+into+reliable+software;TypeScript+%7C+Node.js+%7C+NestJS+%7C+React" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=650&lines=Building+scalable+backend+systems;Turning+ideas+into+reliable+software;TypeScript+%7C+Node.js+%7C+NestJS+%7C+React" />
 
 </div>
 
@@ -24,11 +28,11 @@
 
 </div>
 
-I'm a Full-Stack Developer focused on building scalable SaaS applications, B2B platforms, and reliable backend systems.
+I'm a Full-Stack Developer specializing in building scalable SaaS applications, B2B platforms, and reliable backend systems.
 
-My strongest expertise is in the Node.js ecosystem, with a focus on backend architecture, API development, database optimization, and system integrations.
+My primary focus is backend engineering with Node.js, TypeScript, and NestJS. I enjoy designing application architectures, developing REST APIs, optimizing databases, and integrating third-party services.
 
-I enjoy transforming complex business requirements into clean, maintainable, and high-performance software.
+I also work across the frontend, building modern and responsive applications with React and Next.js.
 
 <br/>
 
@@ -36,26 +40,26 @@ I enjoy transforming complex business requirements into clean, maintainable, and
 <tr>
 <td width="50%" valign="top">
 
-### 🟢 BACKEND FIRST
+### 🟢 Backend Development
 
 - Node.js & TypeScript
 - NestJS & Express
-- REST API architecture
-- Microservices
-- Authentication & authorization
-- Database optimization
+- REST API Development
+- Microservices Architecture
+- Authentication & Authorization
+- Database Optimization
 
 </td>
 <td width="50%" valign="top">
 
-### 🟢 FULL-STACK MINDSET
+### 🟢 Full-Stack Development
 
 - React & Next.js
-- Modern UI development
-- State management
+- Redux
+- Responsive Interfaces
 - PostgreSQL & MongoDB
 - AWS & Docker
-- CI/CD workflows
+- CI/CD Pipelines
 
 </td>
 </tr>
@@ -63,35 +67,35 @@ I enjoy transforming complex business requirements into clean, maintainable, and
 
 ---
 
-<h2 align="center">◈ TECHNOLOGY UNIVERSE ◈</h2>
+<h2 align="center">◈ TECHNOLOGY STACK ◈</h2>
 
 <div align="center">
 
-### `01` — Backend Engineering
+**01 — Backend Engineering**
 
 <img src="https://skillicons.dev/icons?i=nodejs,typescript,nestjs,express&theme=dark" />
 
 <br/><br/>
 
-### `02` — Frontend Development
+**02 — Frontend Development**
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,redux,javascript,html,css&theme=dark" />
 
 <br/><br/>
 
-### `03` — Databases & Storage
+**03 — Databases & Storage**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
 
 <br/><br/>
 
-### `04` — Cloud & Infrastructure
+**04 — Cloud & DevOps**
 
 <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,git&theme=dark" />
 
 <br/><br/>
 
-### `05` — Tools & Testing
+**05 — Tools & Testing**
 
 <img src="https://skillicons.dev/icons?i=jest,postman,vscode,github&theme=dark" />
 
@@ -99,38 +103,38 @@ I enjoy transforming complex business requirements into clean, maintainable, and
 
 ---
 
-<h2 align="center">◈ ENGINEERING INTERESTS ◈</h2>
+<h2 align="center">◈ WHAT I ENJOY BUILDING ◈</h2>
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### ⚙️ Backend Architecture
 
-Designing scalable services, modular systems, and maintainable APIs.
+Scalable APIs, modular services, microservices, and maintainable application architectures.
 
 </td>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
-### ☁️ Cloud Engineering
+### ☁️ Cloud Infrastructure
 
-Building and deploying applications using AWS, Docker, and CI/CD.
+Deploying and maintaining applications with AWS, Docker, and automated CI/CD workflows.
 
 </td>
 </tr>
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 🗄️ Database Engineering
 
-Data modeling, query optimization, indexing, and caching strategies.
+Efficient data models, PostgreSQL optimization, indexing, and caching strategies.
 
 </td>
-<td width="50%" align="center">
+<td width="50%" align="center" valign="top">
 
 ### 🔗 System Integrations
 
-Connecting external services, payment providers, and business platforms.
+Third-party APIs, payment integrations, notification services, and business automation.
 
 </td>
 </tr>
@@ -138,7 +142,7 @@ Connecting external services, payment providers, and business platforms.
 
 ---
 
-<h2 align="center">◈ AI DEVELOPMENT WORKFLOW ◈</h2>
+<h2 align="center">◈ AI-POWERED DEVELOPMENT ◈</h2>
 
 <div align="center">
 
@@ -147,9 +151,25 @@ Connecting external services, payment providers, and business platforms.
 
 <br/><br/>
 
-Using AI-assisted development to explore solutions, accelerate implementation, refactor code, and improve engineering workflows.
+Exploring AI-assisted development to improve implementation workflows, refactor code, debug applications, and discover better engineering solutions.
 
 </div>
+
+---
+
+<h2 align="center">◈ DEVELOPMENT PHILOSOPHY ◈</h2>
+
+<div align="center">
+
+> "First, solve the problem. Then, write the code."
+
+</div>
+
+- Clean and maintainable code over unnecessary complexity.
+- Scalable architecture from the beginning.
+- Performance and reliability matter.
+- Continuous learning and experimentation.
+- Collaboration and knowledge sharing.
 
 ---
 
@@ -157,30 +177,28 @@ Using AI-assisted development to explore solutions, accelerate implementation, r
 
 <div align="center">
 
-**Have an interesting project or opportunity? Let's talk.**
+**Interested in collaboration, new projects, or interesting opportunities?**
 
 <br/>
 
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=vladyslavpluzhnyk%40gmail.com">
-<img src="https://img.shields.io/badge/OPEN_GMAIL-047857?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="mailto:vladyslavpluzhnyk@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL_ADDRESS-065f46?style=for-the-badge&logo=minutemailer&logoColor=white" />
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=vladyslavpluzhnyk%40gmail.com">
+  <img src="https://img.shields.io/badge/CONTACT_ME_ON_GMAIL-047857?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/vladyslav-pluzhnyk/">
-<img src="https://img.shields.io/badge/LINKEDIN-064e3b?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-065f46?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
 
-`vladyslavpluzhnyk@gmail.com`
+<a href="mailto:vladyslavpluzhnyk@gmail.com">
+  <img src="https://img.shields.io/badge/vladyslavpluzhnyk%40gmail.com-064e3b?style=flat-square&logo=gmail&logoColor=white" />
+</a>
 
-<br/>
+<br/><br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,40:047857,100:020617&height=120&section=footer" />
 
-<sub>BUILDING • LEARNING • ENGINEERING</sub>
+<sub>BUILDING · LEARNING · ENGINEERING</sub>
 
 </div>
