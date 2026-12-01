@@ -1,104 +1,178 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Vladyslav Pluzhnyk
-
-### Full-Stack Developer | TypeScript · Node.js · NestJS · React
-
-Building scalable web applications, robust backend systems, and modern digital products.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:052e16,40:065f46,100:10b981&height=220&section=header&text=Vladyslav%20Pluzhnyk&fontSize=42&fontColor=ecfdf5&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20Ideas%20Into%20Software&descAlignY=58&descSize=15" width="100%" />
 
 <br/>
 
 <a href="mailto:vladyslavpluzhnyk@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-166534?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/LET'S_TALK-064e3b?style=for-the-badge&logo=gmail&logoColor=6ee7b7" />
 </a>
 <a href="https://www.linkedin.com/in/vladyslav-pluzhnyk/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-15803D?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-065f46?style=for-the-badge&logo=linkedin&logoColor=6ee7b7" />
 </a>
+
+<br/><br/>
+
+`const developer = "Vladyslav";`
+
+**Turning complex problems into elegant solutions.**
 
 </div>
 
 ---
 
-## 🌿 About Me
+## 🟢 01 / WHO AM I?
 
-I'm a Full-Stack Developer with 5+ years of experience building SaaS and B2B applications.
+```typescript
+class Developer {
+  name = "Vladyslav Pluzhnyk";
+  role = "Full-Stack Engineer";
+  experience = "5+ years";
 
-- 💻 Focused primarily on backend development with **Node.js, TypeScript, and NestJS**.
-- ⚛️ Experienced in building modern interfaces with **React and Next.js**.
-- 🏗️ Interested in scalable architectures, clean code, and software design patterns.
-- ☁️ Experienced with cloud infrastructure, Docker, and AWS.
-- 🔌 Passionate about API development, database optimization, and system integrations.
-- 🤖 Exploring AI-powered development workflows with Cursor and Claude Code.
+  primaryFocus = [
+    "Node.js",
+    "TypeScript",
+    "NestJS",
+    "Backend Architecture"
+  ];
 
----
+  frontend = ["React", "Next.js"];
 
-## 🛠️ Tech Stack
+  currentlyExploring = [
+    "AI-assisted development",
+    "Scalable system design",
+    "Cloud architecture"
+  ];
 
-### Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,typescript,nestjs,express" />
-</p>
+  get motto(): string {
+    return "Build with purpose. Scale with confidence.";
+  }
+}
+```
 
-### Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,js" />
-</p>
+I'm a Full-Stack Developer passionate about engineering reliable, scalable, and user-focused applications.
 
-### Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
-</p>
+My primary focus is backend engineering — designing APIs, building application architecture, optimizing databases, and turning business requirements into maintainable software.
 
-### DevOps & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,linux" />
-</p>
-
-### Tools & Testing
-<p>
-  <img src="https://skillicons.dev/icons?i=jest,postman,vscode,github" />
-</p>
+I also enjoy working across the stack, from backend infrastructure to polished frontend experiences.
 
 ---
 
-## 💡 What I Work On
-
-- Scalable REST API development
-- Backend architecture and microservices
-- SaaS and B2B platforms
-- Database design and query optimization
-- Authentication and authorization
-- Third-party API integrations
-- Responsive web applications
-- CI/CD and cloud deployments
-
----
-
-## 🤖 AI-Assisted Development
-
-I use modern AI-powered tools to improve my development workflow:
-
-- **Cursor** — AI-assisted coding, refactoring, and code navigation.
-- **Claude Code** — AI-assisted implementation, debugging, and development tasks.
-
----
-
-## 📫 Let's Connect
-
-I'm always open to interesting projects, professional connections, and new opportunities.
+## 🟢 02 / MY TECH ARSENAL
 
 <div align="center">
 
+### ⚡ Backend Engineering
+
+<img src="https://skillicons.dev/icons?i=nodejs,typescript,nestjs,express&theme=dark" />
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,js,html,css&theme=dark" />
+
+### 🗄️ Data & Storage
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" />
+
+### ☁️ Infrastructure & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,git,linux&theme=dark" />
+
+### 🔧 Development Tools
+
+<img src="https://skillicons.dev/icons?i=jest,postman,vscode,github&theme=dark" />
+
+</div>
+
+---
+
+## 🟢 03 / THINGS I ENJOY BUILDING
+
+<table>
+<tr>
+<td width="50%">
+
+### ⚙️ Backend Systems
+
+Building reliable APIs, scalable services, and maintainable architectures.
+
+</td>
+<td width="50%">
+
+### 🌐 SaaS Platforms
+
+Creating business applications that solve real-world problems.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🗃️ Database Engineering
+
+Designing efficient data models and optimizing database performance.
+
+</td>
+<td width="50%">
+
+### 🔗 System Integrations
+
+Connecting services, automating workflows, and building seamless integrations.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🟢 04 / MY DEVELOPMENT PHILOSOPHY
+
+> Good software isn't just about making things work. It's about making them work well, scale efficiently, and remain maintainable.
+
+- Clean code over unnecessary complexity.
+- Architecture that supports growth.
+- Performance as a feature, not an afterthought.
+- Continuous learning and experimentation.
+- Collaboration and knowledge sharing.
+
+---
+
+## 🟢 05 / AI-POWERED WORKFLOW
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CURSOR-064e3b?style=for-the-badge&logo=cursor&logoColor=6ee7b7" />
+<img src="https://img.shields.io/badge/CLAUDE_CODE-065f46?style=for-the-badge&logo=claude&logoColor=6ee7b7" />
+
+</div>
+
+I leverage AI-assisted development tools to accelerate implementation, explore solutions, improve code quality, and make everyday engineering workflows more efficient.
+
+---
+
+## 🟢 06 / LET'S BUILD SOMETHING
+
+<div align="center">
+
+### Have an interesting idea or opportunity?
+
+I'm always happy to connect with developers, recruiters, and people building meaningful products.
+
+<br/>
+
 <a href="mailto:vladyslavpluzhnyk@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-166534?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL_ME-047857?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://www.linkedin.com/in/vladyslav-pluzhnyk/">
-  <img src="https://img.shields.io/badge/LinkedIn-15803D?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-065f46?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
 
-### 🌱 Always learning. Always building.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:065f46,100:052e16&height=110&section=footer" width="100%" />
+
+<sub>Designed with 💚 and a passion for engineering.</sub>
 
 </div>
